@@ -52,12 +52,12 @@ const tool2= tool(
 )
 
 
-
 const tools=[tool1,tool2]
 
 const model = new ChatGoogle("gemini-2.5-flash").bindTools(tools)
 
 const toolNode=new ToolNode(tools)
+
 
 const agent=async (state)=>{
 
